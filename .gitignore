@@ -1,0 +1,36 @@
+# Java/IDE ignores
+*.class
+*.log
+*.jar
+*.war
+*.ear
+
+# Build directories
+/bin/
+/out/
+/target/
+/build/
+
+# IDE files
+/.classpath
+/.project
+/.settings/
+/.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven/Gradle
+/.mvn/
+/.gradle/
+build/
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs and runtime
+hs_err_pid*
